@@ -1,5 +1,5 @@
 {
-  "name": "@niyogi/render-mcp",
+  "name": "@iflow-mcp/render-mcp",
   "version": "1.0.1",
   "description": "Render.com MCP server for AI assistants",
   "main": "dist/index.js",
